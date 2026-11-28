@@ -23,17 +23,17 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "example-project",
-    title: "Example project",
-    subtitle: "A short description of what you built.",
+    slug: "tower-of-hanoi",
+    title: "Tower of Hanoi",
+    subtitle: "3D simulation in Unity for the Tower of Hanoi problem",
     description:
-      "A longer introduction to the project. Explain what interested you, what you wanted to investigate, and what you set out to build.",
+      "An interactive 3D simulation in Unity to visualize the solving of the Tower of Hanoi problem as part of a Maths en Jeans project.",
     category: "Engineering",
-    technologies: ["Python", "Mathematics", "Simulation"],
-    year: "2026",
+    technologies: ["Python", "Simulation", "Unity"],
+    year: "2024",
     featured: true,
-    status: "Experimental",
-    image: undefined,
+    status: "Completed",
+    image: "/projects/images/tower-of-hanoi.png",
 
     sections: [
       {

@@ -15,7 +15,7 @@ export function ProjectCard({
       href={`/projects/${project.slug}`}
       className="project-card group block"
     >
-      <div className="relative aspect-5/4 overflow-hidden rounded-sm bg-(--surface)">
+      <div className="relative aspect-5/4 overflow-hidden rounded-xl bg-(--surface)">
         {project.image ? (
           <div
             className="project-image absolute inset-0 bg-cover bg-center"

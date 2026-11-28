@@ -91,6 +91,28 @@
   --sidebar-ring: oklch(0.708 0 0);
 }
 
+@layer base {
+  h1 {
+    @apply py-2 text-5xl font-medium;
+  }
+
+  h2 {
+    @apply py-2 text-4xl font-medium;
+  }
+
+  h3 {
+    @apply text-3xl;
+  }
+
+  h4 {
+    @apply text-2xl;
+  }
+
+  h5 {
+    @apply text-xl;
+  }
+}
+
 * {
   box-sizing: border-box;
 }
@@ -138,8 +160,12 @@ a {
   transform: scale(1.035);
 }
 
+.project-card:active .project-image {
+  transform: scale(1);
+}
+
 .project-card:hover .project-arrow {
-  transform: translate(3px, -3px);
+  transform: translate(1px, -1px);
 }
 
 .project-arrow {
