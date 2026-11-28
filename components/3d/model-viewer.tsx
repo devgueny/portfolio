@@ -37,7 +37,7 @@ export default function ModelViewer({ model, className }: ModelViewerProps) {
   }, []);
 
   return (
-    <div className={className ?? "h-[480px] w-full"}>
+    <div className={className ?? "h-120 w-full"}>
       <ModelScene url={model} mouse={mouse} />
     </div>
   );

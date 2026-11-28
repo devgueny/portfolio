@@ -47,7 +47,7 @@ export default async function ProjectPage({ params }: Props) {
 
       {/* HEADER */}
 
-      <header className="mb-14 mt-16 max-w-[750px]">
+      <header className="mb-14 mt-16 max-w-187.5">
         <div className="eyebrow mb-6">
           {project.category} / {project.year}
         </div>
@@ -64,7 +64,7 @@ export default async function ProjectPage({ params }: Props) {
           {project.technologies.map((technology) => (
             <span
               key={technology}
-              className="rounded-full border border-[var(--border)] px-3 py-1.5 text-xs text-muted"
+              className="rounded-full border border-border px-3 py-1.5 text-xs text-muted"
             >
               {technology}
             </span>
@@ -76,7 +76,7 @@ export default async function ProjectPage({ params }: Props) {
 
       {project.image && (
         <div
-          className="mb-16 aspect-[16/9] w-full rounded-sm bg-cover bg-center"
+          className="mb-16 aspect-video w-full rounded-sm bg-cover bg-center"
           style={{ backgroundImage: `url(${project.image})` }}
           role="img"
           aria-label={`Image illustrating ${project.title}`}
@@ -108,7 +108,7 @@ export default async function ProjectPage({ params }: Props) {
                     href={link.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 text-sm hover:text-[var(--accent)]"
+                    className="flex items-center gap-2 text-sm hover:text-accent"
                   >
                     {link.label}
                     <ArrowUpRight size={14} />
@@ -119,7 +119,7 @@ export default async function ProjectPage({ params }: Props) {
           )}
         </aside>
 
-        <div className="max-w-[650px]">
+        <div className="max-w-162.5">
           {project.sections.map((section, index) => (
             <section key={section.heading} className="mb-12">
               <p className="eyebrow mb-4">
@@ -141,7 +141,7 @@ export default async function ProjectPage({ params }: Props) {
       <div className="section-divider mt-10 pt-8">
         <Link
           href="/#projects"
-          className="inline-flex items-center gap-2 text-sm hover:text-[var(--accent)]"
+          className="inline-flex items-center gap-2 text-sm hover:text-accent"
         >
           <ArrowLeft size={15} />
           Back to all projects

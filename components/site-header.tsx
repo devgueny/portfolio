@@ -4,7 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 export function SiteHeader() {
   return (
     <header className="container-main">
-      <div className="flex h-[76px] items-center justify-between border-b border-[var(--border)]">
+      <div className="flex h-19 items-center justify-between border-b border-border">
         <Link href="/" className="text-[17px] font-semibold tracking-tight">
           evgueny<span className="font-medium">.page</span>
         </Link>

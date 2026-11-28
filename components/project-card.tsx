@@ -15,7 +15,7 @@ export function ProjectCard({
       href={`/projects/${project.slug}`}
       className="project-card group block"
     >
-      <div className="relative aspect-[5/4] overflow-hidden rounded-sm bg-[var(--surface)]">
+      <div className="relative aspect-5/4 overflow-hidden rounded-sm bg-(--surface)">
         {project.image ? (
           <div
             className="project-image absolute inset-0 bg-cover bg-center"
@@ -25,7 +25,7 @@ export function ProjectCard({
           />
         ) : (
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-3">
-            <span className="font-mono text-3xl text-[var(--accent)]">
+            <span className="font-mono text-3xl text-accent">
               {String(index + 1).padStart(2, "0")}
             </span>
             <span className="eyebrow">{project.category}</span>
@@ -57,7 +57,7 @@ export function ProjectCard({
         {project.technologies.map((technology) => (
           <span
             key={technology}
-            className="rounded-full border border-[var(--border)] px-2.5 py-1 text-[10px] text-muted"
+            className="rounded-full border border-border px-2.5 py-1 text-[10px] text-muted"
           >
             {technology}
           </span>

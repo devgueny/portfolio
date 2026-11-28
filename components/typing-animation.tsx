@@ -65,7 +65,7 @@ export default function TypingAnimation() {
       <span>{displayedText}</span>
 
       <span
-        className="ml-1 inline-block h-[1em] w-[2px] animate-pulse bg-current"
+        className="ml-1 inline-block h-[1em] w-0.5 animate-pulse bg-current"
         aria-hidden="true"
       />
     </span>

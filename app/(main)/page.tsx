@@ -19,16 +19,15 @@ export default function Home() {
             Engineering · Coding · Curiosity
           </div>
 
-          <h1 className="max-w-[760px] text-5xl font-medium leading-20 tracking-tighter sm:text-7xl grid items-center gap-2 grid-rows-2">
+          <h1 className="max-w-190 text-5xl font-medium leading-20 tracking-tighter sm:text-7xl grid items-center gap-2 grid-rows-2">
             <TypingAnimation />
             <span>
-              I&apos;m{" "}
-              <span className="text-[var(--accent-foreground)]">Evgueny</span>
+              I&apos;m <span className="text-accent-foreground">Evgueny</span>
             </span>
           </h1>
 
           <div className="mt-8 flex flex-col justify-between gap-8">
-            <p className="max-w-[410px] text-[15px] leading-7 text-muted-foreground">
+            <p className="max-w-102.5 text-[15px] leading-7 text-muted-foreground">
               I&apos;m a student interested in engineering, physics and coding.
               <br />
               <br />
@@ -81,7 +80,7 @@ export default function Home() {
             ))}
           </div>
         ) : (
-          <div className="rounded-sm bg-[var(--surface)] px-6 py-16 text-center">
+          <div className="rounded-sm bg-(--surface) px-6 py-16 text-center">
             <p className="text-sm text-muted-foreground">
               New projects are currently taking shape.
             </p>
@@ -91,7 +90,7 @@ export default function Home() {
         <div className="mt-12 flex justify-center">
           <Link
             href="#projects"
-            className="border-b border-[var(--foreground)] pb-1 text-sm transition-colors hover:text-[var(--accent)]"
+            className="border-b border-foreground pb-1 text-sm transition-colors hover:text-accent"
           >
             More projects coming soon
           </Link>
@@ -113,7 +112,7 @@ export default function Home() {
               things work.
             </h2>
 
-            <div className="max-w-[480px]">
+            <div className="max-w-120">
               <p className="text-[15px] leading-7 text-muted-foreground">
                 I love the feeling of figuring out the basic principles of
                 everyday things around me. One weekend, I went to fix a{" "}
@@ -152,7 +151,7 @@ export default function Home() {
 
               <Link
                 href="#projects"
-                className="mt-7 inline-flex items-center gap-2 text-sm font-medium hover:text-[var(--accent)]"
+                className="mt-7 inline-flex items-center gap-2 text-sm font-medium hover:text-accent"
               >
                 Explore my projects
                 <ArrowUpRight size={15} />
@@ -181,7 +180,7 @@ export default function Home() {
             ].map((interest) => (
               <span
                 key={interest}
-                className="rounded-full border border-[var(--border)] px-4 py-2 text-xs text-muted-foreground transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
+                className="rounded-full border border-border px-4 py-2 text-xs text-muted-foreground transition-colors hover:border-accent hover:text-accent"
               >
                 {interest}
               </span>
