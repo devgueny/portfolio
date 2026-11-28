@@ -8,7 +8,6 @@ export type Project = {
   title: string;
   subtitle: string;
   description: string;
-  category: string;
   technologies: string[];
   year: string;
   featured: boolean;
@@ -28,7 +27,6 @@ export const projects: Project[] = [
     subtitle: "3D simulation in Unity for the Tower of Hanoi problem",
     description:
       "An interactive 3D simulation in Unity to visualize the solving of the Tower of Hanoi problem as part of a Maths en Jeans project.",
-    category: "Engineering",
     technologies: ["Python", "Simulation", "Unity"],
     year: "2024",
     featured: true,
@@ -53,7 +51,7 @@ export const projects: Project[] = [
     links: [
       {
         label: "Source code",
-        url: "https://github.com/",
+        url: "https://github.com/devgueny/box-algorithm-unity",
       },
     ],
   },

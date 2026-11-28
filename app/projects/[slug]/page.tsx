@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default async function ProjectPage({ params }: Props) {
+async function ProjectContent({ params }: Props) {
   const { slug } = await params;
   const project = getProjectBySlug(slug);
 
@@ -36,61 +37,45 @@ export default async function ProjectPage({ params }: Props) {
   }
 
   return (
-    <article className="container-main pb-24 pt-16">
-      <Link
-        href="/#projects"
-        className="inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-black"
-      >
-        <ArrowLeft size={15} />
-        Back to projects
-      </Link>
-
+    <>
       {/* HEADER */}
+      <header className="mb-14 mt-8 w-full flex justify-center gap-10">
+        {/* IMAGE */}
+        {project.image && (
+          <div
+            className="mb-16 w-1/3 aspect-square rounded-xl bg-cover bg-center"
+            style={{ backgroundImage: `url(${project.image})` }}
+            role="img"
+            aria-label={`Image illustrating ${project.title}`}
+          />
+        )}
+        <div className="w-full">
+          <h1 className="text-4xl font-medium tracking-[-0.045em] sm:text-6xl">
+            {project.title}
+          </h1>
 
-      <header className="mb-14 mt-16 max-w-187.5">
-        <div className="eyebrow mb-6">
-          {project.category} / {project.year}
-        </div>
+          <p className="mt-5 text-lg leading-8 text-muted max-w-120">
+            {project.description}
+          </p>
 
-        <h1 className="text-4xl font-medium tracking-[-0.045em] sm:text-6xl">
-          {project.title}
-        </h1>
-
-        <p className="mt-5 text-lg leading-8 text-muted">
-          {project.description}
-        </p>
-
-        <div className="mt-7 flex flex-wrap gap-2">
-          {project.technologies.map((technology) => (
-            <span
-              key={technology}
-              className="rounded-full border border-border px-3 py-1.5 text-xs text-muted"
-            >
-              {technology}
-            </span>
-          ))}
+          <div className="mt-7 flex flex-wrap gap-2">
+            {project.technologies.map((technology) => (
+              <span
+                key={technology}
+                className="rounded-full border border-border px-3 py-1.5 text-xs text-muted"
+              >
+                {technology}
+              </span>
+            ))}
+          </div>
         </div>
       </header>
 
-      {/* IMAGE */}
-
-      {project.image && (
-        <div
-          className="mb-16 aspect-video w-full rounded-sm bg-cover bg-center"
-          style={{ backgroundImage: `url(${project.image})` }}
-          role="img"
-          aria-label={`Image illustrating ${project.title}`}
-        />
-      )}
-
       {/* PROJECT INFORMATION */}
-
       <div className="grid gap-14 sm:grid-cols-[200px_1fr]">
         <aside>
           <div className="section-divider pt-4">
             <p className="eyebrow">Project details</p>
-
-            <p className="mt-4 text-sm">{project.category}</p>
 
             <p className="mt-2 text-sm text-muted">{project.year}</p>
 
@@ -137,6 +122,34 @@ export default async function ProjectPage({ params }: Props) {
           ))}
         </div>
       </div>
+    </>
+  );
+}
+
+function ProjectSkeleton() {
+  return (
+    <div className="mb-14 mt-16 animate-pulse">
+      <div className="mb-6 h-4 w-32 rounded bg-border" />
+      <div className="h-12 w-2/3 rounded bg-border" />
+      <div className="mt-5 h-6 w-full max-w-xl rounded bg-border" />
+    </div>
+  );
+}
+
+export default function ProjectPage({ params }: Props) {
+  return (
+    <article className="container-main pb-24 pt-16">
+      <Link
+        href="/#projects"
+        className="inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-black"
+      >
+        <ArrowLeft size={15} />
+        Back to projects
+      </Link>
+
+      <Suspense fallback={<ProjectSkeleton />}>
+        <ProjectContent params={params} />
+      </Suspense>
 
       <div className="section-divider mt-10 pt-8">
         <Link

@@ -28,7 +28,6 @@ export function ProjectCard({
             <span className="font-mono text-3xl text-accent">
               {String(index + 1).padStart(2, "0")}
             </span>
-            <span className="eyebrow">{project.category}</span>
           </div>
         )}
 
