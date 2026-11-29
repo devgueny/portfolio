@@ -15,7 +15,7 @@ export default function Home() {
       {/* HERO */}
 
       <section className="pb-24 pt-24 sm:pb-40 flex relative">
-        <div className="z-10">
+        <div className="z-10 bg-background/40 backdrop-blur-xs py-6 pr-6">
           <div className="eyebrow mb-8 flex items-center gap-3">
             Engineering · Coding · Curiosity
           </div>
@@ -46,7 +46,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className=" w-[40vw] z-0 absolute right-0 top-25 ">
+        <div className=" w-140 z-0 absolute right-0 top-25 ">
           <ModelViewer model="/model/raspberry.glb" />
           <ModelExplanation />
         </div>

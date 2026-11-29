@@ -190,59 +190,59 @@ TowerOfHanoi(n,'A','B','C')
     ],
   },
 
-  {
-    slug: "raspberry-pi",
-    title: "Raspberry Pi Project",
-    subtitle: "Exploring embedded systems",
-    description: "A personal project exploring hardware and software.",
-    technologies: ["Python", "Raspberry Pi", "Linux"],
-    year: "2026",
-    featured: true,
-    status: "In progress",
+  // {
+  //   slug: "raspberry-pi",
+  //   title: "Raspberry Pi Project",
+  //   subtitle: "Exploring embedded systems",
+  //   description: "A personal project exploring hardware and software.",
+  //   technologies: ["Python", "Raspberry Pi", "Linux"],
+  //   year: "2026",
+  //   featured: true,
+  //   status: "In progress",
 
-    sections: [
-      {
-        heading: "Why?",
-        content: [
-          {
-            type: "paragraph",
-            text: "We needed a simple way to present this problem during the Math en Jeans convention in Paris.",
-          },
-          {
-            type: "image",
-            src: "/projects/tower-of-hanoi/maths-en-jeans-presentation.jpg",
-            alt: "Presentation",
-          },
-          {
-            type: "paragraph",
-            text: "The goal is to create a compact and versatile computing platform.",
-          },
-        ],
-      },
-      {
-        heading: "Implementation",
-        content: [
-          {
-            type: "paragraph",
-            text: "The software is written in Python.",
-          },
-          {
-            type: "code",
-            language: "python",
-            code: `print("Hello, world!")`,
-          },
-          {
-            type: "list",
-            items: [
-              "Configure the Raspberry Pi",
-              "Install the required dependencies",
-              "Develop the application",
-            ],
-          },
-        ],
-      },
-    ],
-  },
+  //   sections: [
+  //     {
+  //       heading: "Why?",
+  //       content: [
+  //         {
+  //           type: "paragraph",
+  //           text: "We needed a simple way to present this problem during the Math en Jeans convention in Paris.",
+  //         },
+  //         {
+  //           type: "image",
+  //           src: "/projects/tower-of-hanoi/maths-en-jeans-presentation.jpg",
+  //           alt: "Presentation",
+  //         },
+  //         {
+  //           type: "paragraph",
+  //           text: "The goal is to create a compact and versatile computing platform.",
+  //         },
+  //       ],
+  //     },
+  //     {
+  //       heading: "Implementation",
+  //       content: [
+  //         {
+  //           type: "paragraph",
+  //           text: "The software is written in Python.",
+  //         },
+  //         {
+  //           type: "code",
+  //           language: "python",
+  //           code: `print("Hello, world!")`,
+  //         },
+  //         {
+  //           type: "list",
+  //           items: [
+  //             "Configure the Raspberry Pi",
+  //             "Install the required dependencies",
+  //             "Develop the application",
+  //           ],
+  //         },
+  //       ],
+  //     },
+  //   ],
+  // },
 ];
 
 // {
