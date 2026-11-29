@@ -1,10 +1,11 @@
 import Link from "next/link";
-import { ArrowDownRight, ArrowUpRight, Info } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 
 import { ProjectCard } from "@/components/project-card";
 import { getFeaturedProjects, projects } from "@/content/projects";
 import ModelViewer from "@/components/3d/model-viewer";
 import TypingAnimation from "@/components/typing-animation";
+import { ModelExplanation } from "@/components/model-explanation";
 
 export default function Home() {
   const featuredProjects = getFeaturedProjects();
@@ -46,14 +47,8 @@ export default function Home() {
         </div>
 
         <div className=" w-[40vw] z-0 absolute right-0 top-25 ">
-          <ModelViewer model="/models/raspberry.glb" />
-          <Link
-            href={"/raspberry-pi-mechanical-drawing.pdf"}
-            className="flex justify-center items-center gap-1 absolute -bottom-10 right-0 text-sm text-muted"
-          >
-            <Info size={14} />
-            Modeled in Blender
-          </Link>
+          <ModelViewer model="/model/raspberry.glb" />
+          <ModelExplanation />
         </div>
       </section>
 

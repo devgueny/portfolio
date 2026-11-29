@@ -59,7 +59,7 @@ export const projects: Project[] = [
     subtitle: "3D simulation in Unity for the Tower of Hanoi problem",
     description:
       "An interactive 3D simulation in Unity to visualize the solving of the Tower of Hanoi problem as part of a Maths en Jeans project.",
-    technologies: ["Python", "Simulation", "Unity"],
+    technologies: ["Python", "Simulation", "Unity", "C#"],
     year: "2024",
     featured: true,
     status: "Completed",
@@ -96,7 +96,7 @@ TowerOfHanoi(n,'A','B','C')
           },
           {
             type: "paragraph",
-            text: "I then used this logic in C# to animate the boxes. The hardest part was actually animating the boxes and figuring out how Unity worked. I don't have a lot of experience with it, so it took me a long time to finish this project.",
+            text: "I then used this logic in C# to animate the boxes. The hardest part was actually animating the boxes and figuring out how Unity worked. It took me a long time to finish this project, since a recursive algorithm executes instantaneously in memory, while simulations like these require 3D physics so you could actually follow the moves.",
           },
         ],
       },
@@ -105,7 +105,7 @@ TowerOfHanoi(n,'A','B','C')
         content: [
           {
             type: "paragraph",
-            text: "We needed a simple way to present this problem during the Math en Jeans convention in Paris, so I thought that a Unity simulation would be a fun and interactive way to illustrate our work.",
+            text: "We needed a simple way to present this problem during the Maths en Jeans convention in Paris, so I thought that a Unity simulation would be a fun and interactive way to illustrate our work. During this presentation, we explained how we found the minimum number of moves for this problem and the simulation was useful for that.",
           },
           {
             type: "image",
@@ -120,6 +120,72 @@ TowerOfHanoi(n,'A','B','C')
       {
         label: "Source code",
         url: "https://github.com/devgueny/box-algorithm-unity",
+      },
+    ],
+  },
+
+  {
+    slug: "clock-app",
+    title: "Clock Web App",
+    subtitle: "An extremely customizable clock app",
+    description:
+      "A distraction-free, customizable clock and exam timer web app built to replace classroom timers, with features such as cross-tab synced notes and shareable configurations.",
+    technologies: ["Next.js", "Design", "TypeScript"],
+    year: "2025",
+    featured: true,
+    status: "Completed",
+    image: "/projects/images/clock-app.png",
+
+    sections: [
+      {
+        heading: "The idea",
+        content: [
+          {
+            type: "paragraph",
+            text: "I noticed that my teachers were often using websites to display the time during an exam, but these websites almost always had ads and distracting elements. This is why I decided to create my own clock web app that could show the time or a timer.",
+          },
+          {
+            type: "paragraph",
+            text: "Even though it may seem like a simple project, I kept adding features for fun. What started as a bare-bones project ended up having more than 6000 lines of TypeScript code.",
+          },
+        ],
+      },
+      {
+        heading: "The process",
+        content: [
+          {
+            type: "paragraph",
+            text: "I used Next.js as the framework, Tailwind CSS for styling, Shadcn for the components library, Dexie for the database and Framer Motion for the animations.",
+          },
+          {
+            type: "paragraph",
+            text: "I added features such as notes under the clock that syncs between all open tabs (so that teachers could add messages during exams), appearance settings (clock positioning, colors, fonts, background images...), link sharing (so  you chould share your appearance configuration with a link).",
+          },
+          {
+            type: "paragraph",
+            text: "The hardest part was figuring out how to persist all of these settings and parameters. I discovered Dexie, which allowed me to learn about state management. In the same way, the notes feature that syncs between tabs taught me about broadcasting channels.",
+          },
+        ],
+      },
+      {
+        heading: "What I learned",
+        content: [
+          {
+            type: "paragraph",
+            text: "This simple project improved my web design skills, taught me state management, and designing an interface that stays clean. It was my first true web project.",
+          },
+        ],
+      },
+    ],
+
+    links: [
+      {
+        label: "Live website",
+        url: "https://clock-cuboost.vercel.app",
+      },
+      {
+        label: "Source code",
+        url: "https://github.com/devgueny/clock",
       },
     ],
   },
