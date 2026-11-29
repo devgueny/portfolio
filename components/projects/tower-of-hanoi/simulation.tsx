@@ -53,13 +53,11 @@ export default function TowerOfHanoi() {
   return (
     <div>
       {!isLoaded && (
-        <div className="flex flex-col justify-center gap-4 items-center w-full aspect-video">
+        <div className="flex flex-col justify-center gap-4 items-center w-full aspect-video mb-10">
           <Spinner className="size-12" />
           Starting simulation... {Math.round(loadingProgression * 100)}%
         </div>
       )}
-
-      {/* <Progress value={30} className="w-2xl" /> */}
 
       <div className="flex justify-center w-full gap-10">
         <div className={isLoaded ? "w-full" : "h-0 w-0"}>
@@ -95,6 +93,11 @@ export default function TowerOfHanoi() {
           )}
         </div>
       </div>
+
+      <p className="text-[15px] leading-8 text-muted mt-4">
+        You can change the number of boxes by clicking on the number on top of
+        boîtes and entering a value between 2 and 10.
+      </p>
     </div>
   );
 }
