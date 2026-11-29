@@ -5,6 +5,8 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 
 import { getAllProjectSlugs, getProjectBySlug } from "@/content/projects";
+import ProjectContentRenderer from "@/components/projects/project-content-renderer";
+import CustomContent from "@/content/custom-content";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -105,19 +107,17 @@ async function ProjectContent({ params }: Props) {
         </aside>
 
         <div className="max-w-162.5">
-          {project.sections.map((section, index) => (
+          {project.sections.map((section) => (
             <section key={section.heading} className="mb-12">
-              <p className="eyebrow mb-4">
-                {String(index + 1).padStart(2, "0")}
-              </p>
-
               <h2 className="mb-4 text-xl font-medium tracking-tight">
                 {section.heading}
               </h2>
 
-              <p className="whitespace-pre-line text-[15px] leading-8 text-muted">
-                {section.body}
-              </p>
+              {section.content && (
+                <ProjectContentRenderer blocks={section.content} />
+              )}
+
+              {section.custom && <CustomContent id={section.custom} />}
             </section>
           ))}
         </div>
