@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 
 export function SiteHeader() {
   return (
@@ -21,13 +20,13 @@ export function SiteHeader() {
             About
           </Link>
 
-          <a
+          {/* <a
             href="mailto:hello@example.com"
             className="flex items-center gap-1 transition-colors hover:text-black"
           >
             Contact
             <ArrowUpRight size={13} />
-          </a>
+          </a> */}
         </nav>
       </div>
     </header>

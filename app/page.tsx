@@ -158,7 +158,7 @@ export default function Home() {
 
       {/* INTERESTS */}
 
-      <section className="pb-20">
+      {/* <section className="pb-20">
         <div className="section-divider pt-5">
           <p className="eyebrow">03 / Current interests</p>
 
@@ -182,7 +182,7 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
     </div>
   );
 }
