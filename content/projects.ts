@@ -98,6 +98,11 @@ TowerOfHanoi(n,'A','B','C')
             type: "paragraph",
             text: "I then used this logic in C# to animate the boxes. The hardest part was actually animating the boxes and figuring out how Unity worked. It took me a long time to finish this project, since a recursive algorithm executes instantaneously in memory, while simulations like these require 3D physics so you could actually follow the moves.",
           },
+          {
+            type: "image",
+            src: "/projects/tower-of-hanoi/unity-editor.png",
+            alt: "Working on project in Unity Editor",
+          },
         ],
       },
       {
