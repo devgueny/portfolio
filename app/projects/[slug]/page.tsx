@@ -45,7 +45,7 @@ async function ProjectContent({ params }: Props) {
         {/* IMAGE: second on mobile, first on md+ */}
         {project.image && (
           <div
-            className="order-2 mb-16 aspect-square sm:aspect-video rounded-xl bg-cover bg-center md:order-1 md:w-1/3"
+            className="order-2 mb-16 md:aspect-square aspect-video rounded-xl bg-cover bg-center md:order-1 md:w-1/3"
             style={{ backgroundImage: `url(${project.image})` }}
             role="img"
             aria-label={`Image illustrating ${project.title}`}
@@ -108,7 +108,7 @@ async function ProjectContent({ params }: Props) {
           )}
         </aside>
 
-        <div className="max-w-162.5">
+        <div className="md:max-w-162.5 max-w-3xl">
           {project.sections.map((section) => (
             <section key={section.heading} className="mb-12">
               <h2 className="mb-4 text-xl font-medium tracking-tight">
