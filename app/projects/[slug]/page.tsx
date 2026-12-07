@@ -41,22 +41,24 @@ async function ProjectContent({ params }: Props) {
   return (
     <>
       {/* HEADER */}
-      <header className="mb-14 mt-8 w-full flex justify-center gap-10">
-        {/* IMAGE */}
+      <header className="mb-14 mt-8 flex w-full flex-col justify-center gap-10 md:flex-row">
+        {/* IMAGE: second on mobile, first on md+ */}
         {project.image && (
           <div
-            className="mb-16 w-1/3 aspect-square rounded-xl bg-cover bg-center"
+            className="order-2 mb-16 aspect-square sm:aspect-video rounded-xl bg-cover bg-center md:order-1 md:w-1/3"
             style={{ backgroundImage: `url(${project.image})` }}
             role="img"
             aria-label={`Image illustrating ${project.title}`}
           />
         )}
-        <div className="w-full">
-          <h1 className="text-4xl font-medium tracking-[-0.045em] sm:text-6xl">
+
+        {/* TEXT: first on mobile, second on md+ */}
+        <div className="order-1 w-full md:order-2">
+          <h1 className="text-4xl font-medium tracking-[-0.045em] md:text-6xl">
             {project.title}
           </h1>
 
-          <p className="mt-5 text-lg leading-8 text-muted max-w-120">
+          <p className="mt-5 md:max-w-120 text-lg leading-8 text-muted">
             {project.description}
           </p>
 
@@ -74,7 +76,7 @@ async function ProjectContent({ params }: Props) {
       </header>
 
       {/* PROJECT INFORMATION */}
-      <div className="grid gap-14 sm:grid-cols-[200px_1fr]">
+      <div className="grid gap-14 md:grid-cols-[200px_1fr]">
         <aside>
           <div className="section-divider pt-4">
             <p className="eyebrow">Project details</p>

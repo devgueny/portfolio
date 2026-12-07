@@ -1,13 +1,7 @@
-import Image from "next/image";
 import type { ProjectBlock } from "@/content/projects";
-import {
-  CodeBlock,
-  CodeBlockActions,
-  CodeBlockContent,
-  CodeBlockCopyButton,
-  CodeBlockHeader,
-  CodeBlockTitle,
-} from "../ui/code-block";
+import Image from "next/image";
+
+import { ProjectCodeBlock } from "./project-code-block";
 
 type Props = {
   blocks: ProjectBlock[];
@@ -67,15 +61,9 @@ export default function ProjectContentRenderer({ blocks }: Props) {
 
           case "code":
             return (
-              <CodeBlock key={index}>
-                <CodeBlockHeader>
-                  <CodeBlockTitle>{block.language}</CodeBlockTitle>
-                  <CodeBlockActions>
-                    <CodeBlockCopyButton value={block.code} />
-                  </CodeBlockActions>
-                </CodeBlockHeader>
-                <CodeBlockContent>{block.code}</CodeBlockContent>
-              </CodeBlock>
+              <div className="grid w-full min-w-0 grid-cols-1" key={index}>
+                <ProjectCodeBlock block={block} />
+              </div>
             );
 
           case "list":
