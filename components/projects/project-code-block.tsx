@@ -15,7 +15,7 @@ import {
 type CodeBlockData = Extract<ProjectBlock, { type: "code" }>;
 
 export function ProjectCodeBlock({ block }: { block: CodeBlockData }) {
-  const lines = useHighlightedCode(block.code, block.language || "py");
+  const lines = useHighlightedCode(block.code, block.language || "ansi");
 
   return (
     <CodeBlock>
