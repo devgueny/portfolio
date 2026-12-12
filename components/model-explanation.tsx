@@ -29,7 +29,7 @@ export function ModelExplanation() {
           render={
             <Button
               variant={"ghost"}
-              className="flex justify-center items-center gap-1 absolute -bottom-10 right-0 text-muted"
+              className="flex justify-center items-center gap-1 absolute sm:-bottom-10 -bottom-20 right-0 text-muted z-20"
             >
               <Info size={14} />
               Why and How

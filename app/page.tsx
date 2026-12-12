@@ -14,13 +14,14 @@ export default function Home() {
     <div className="container-main">
       {/* HERO */}
 
-      <section className="pb-24 pt-24 sm:pb-40 flex relative">
-        <div className="z-10 bg-background/40 backdrop-blur-xs py-6 pr-6">
+      <section className="py-24 sm:pb-40 flex relative">
+        <div className="bg-background/80 backdrop-blur-xs absolute w-screen -left-12 h-10/12 z-10 lg:hidden"></div>
+        <div className="z-10 py-6 pr-6 w-full min-w-0">
           <div className="eyebrow mb-8 flex items-center gap-3">
             Engineering · Coding · Curiosity
           </div>
 
-          <h1 className="max-w-190 text-5xl font-medium leading-20 tracking-tighter sm:text-7xl grid items-center gap-2 grid-rows-2">
+          <h1 className="max-w-190 text-5xl font-medium leading-20 tracking-tighter sm:text-7xl w-full overflow-clip grid items-center gap-2 grid-rows-2">
             <TypingAnimation />
             <span>
               I&apos;m <span className="text-accent-foreground">Evgueny</span>
@@ -46,7 +47,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className=" w-140 z-0 absolute right-0 top-25 ">
+        <div className="w-140 absolute right-0 top-25 ">
           <ModelViewer model="/model/raspberry.glb" />
           <ModelExplanation />
         </div>
@@ -82,14 +83,14 @@ export default function Home() {
           </div>
         )}
 
-        <div className="mt-12 flex justify-center">
+        {/* <div className="mt-12 flex justify-center">
           <Link
             href="#projects"
             className="border-b border-foreground pb-1 text-sm transition-colors hover:text-accent"
           >
             More projects coming soon
           </Link>
-        </div>
+        </div> */}
       </section>
 
       {/* ABOUT */}

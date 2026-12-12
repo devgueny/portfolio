@@ -14,10 +14,10 @@ import { useEffect, useState } from "react";
 // ];
 
 const greetings = [
-  "Hello, world!",
+  // "Hello, world!",
   "Bonjour le monde !",
   "Hallo, Welt!",
-  "Привет, мир!",
+  // "Привет, мир!",
 ];
 
 export default function TypingAnimation() {
@@ -61,7 +61,7 @@ export default function TypingAnimation() {
   }, [displayedText, deleting, greetingIndex]);
 
   return (
-    <span className="inline-flex items-center">
+    <span className="inline-flex items-center text-nowrap overflow-clip">
       <span>{displayedText}</span>
 
       <span
