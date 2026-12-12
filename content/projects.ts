@@ -194,6 +194,84 @@ TowerOfHanoi(n,'A','B','C')
       },
     ],
   },
+  {
+    slug: "projectile-simulation",
+    title: "Projectile Simulation",
+    subtitle: "Physics & energy graphs",
+    description:
+      "Interactive projectile motion simulator in TypeScript and Next.js with real-time energy plots.",
+    technologies: ["Next.js", "Simulation", "TypeScript"],
+    year: "2026",
+    featured: true,
+    status: "Completed",
+    image: "/projects/images/projectile-motion.png",
+
+    sections: [
+      {
+        heading: "Simulation",
+        custom: "projectile-simulation",
+      },
+      {
+        heading: "How?",
+        content: [
+          {
+            type: "paragraph",
+            text: "I kept the physics in pure TypeScript and then asked Claude to make the repetitive canvas rendering code. I then added some graphs using the values that I got from the simulation.",
+          },
+
+          {
+            type: "paragraph",
+            text: "The initial state is created this way (plus calculates vx and vy):",
+          },
+          {
+            type: "code",
+            language: "ts",
+            code: `export function createState(p: Params): State {
+              return {
+                t: 0,
+                x: 0,
+                y: p.height,
+                vx: p.speed * Math.cos(rad(p.angle)),
+                vy: p.speed * Math.sin(rad(p.angle)),
+                landed: false,
+              };
+            }`,
+          },
+          {
+            type: "paragraph",
+            text: "Each step updates velocity from gravity and quadratic drag first, moves position with that new velocity:",
+          },
+          {
+            type: "code",
+            language: "ts",
+            code: `const vx = s.vx + ax * dt;
+const vy = s.vy + ay * dt;
+const x = s.x + vx * dt;
+const y = s.y + vy * dt;`,
+          },
+          {
+            type: "paragraph",
+            text: "To then calculate the Kinetic and Potential Energy for the graph, I used this:",
+          },
+          {
+            type: "code",
+            language: "ts",
+            code: `const ke = 0.5 * speed * speed;
+const pe = p.gravity * s.y;`,
+          },
+        ],
+      },
+      {
+        heading: "What I learned?",
+        content: [
+          {
+            type: "paragraph",
+            text: "I wanted to apply the physics formulas learned in class in a clean Next.js simulation. We saw how we could do it in Python in class, so I was easily able to use that knowledge and apply it  in TypeScript.",
+          },
+        ],
+      },
+    ],
+  },
 
   // {
   //   slug: "raspberry-pi",
