@@ -51,7 +51,10 @@ export function createState(p: Params): State {
 export function step(s: State, p: Params, dt: number): State {
   if (s.landed) return s;
 
-  const speed = Math.hypot(s.vx, s.vy);
+  const speed = Math.hypot(
+    s.vx,
+    s.vy,
+  ); /** Handy little thing that returns the square root of the sum of squares of its arguments. **/
   const ax = -p.drag * speed * s.vx;
   const ay = -p.gravity - p.drag * speed * s.vy;
 
@@ -74,7 +77,7 @@ export function step(s: State, p: Params, dt: number): State {
   return { t: s.t + dt, x, y, vx, vy, landed: false };
 }
 
-/** Closed-form results for the NO-drag case. Used for the ghost path and scaling. */
+/** The NO-drag case. Used for the ghost path and scaling. */
 export function analytic(p: Params) {
   const vy0 = p.speed * Math.sin(rad(p.angle));
   const vx0 = p.speed * Math.cos(rad(p.angle));

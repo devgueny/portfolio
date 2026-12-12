@@ -128,72 +128,6 @@ TowerOfHanoi(n,'A','B','C')
       },
     ],
   },
-
-  {
-    slug: "clock-app",
-    title: "Clock Web App",
-    subtitle: "An extremely customizable clock app",
-    description:
-      "A distraction-free, customizable clock and exam timer web app built to replace classroom timers, with features such as cross-tab synced notes and shareable configurations.",
-    technologies: ["Next.js", "Design", "TypeScript"],
-    year: "2025",
-    featured: true,
-    status: "Completed",
-    image: "/projects/images/clock-app.png",
-
-    sections: [
-      {
-        heading: "The idea",
-        content: [
-          {
-            type: "paragraph",
-            text: "I noticed that my teachers were often using websites to display the time during an exam, but these websites almost always had ads and distracting elements. This is why I decided to create my own clock web app that could show the time or a timer.",
-          },
-          {
-            type: "paragraph",
-            text: "Even though it may seem like a simple project, I kept adding features for fun. What started as a bare-bones project ended up having more than 6000 lines of TypeScript code.",
-          },
-        ],
-      },
-      {
-        heading: "The process",
-        content: [
-          {
-            type: "paragraph",
-            text: "I used Next.js as the framework, Tailwind CSS for styling, Shadcn for the components library, Dexie for the database and Framer Motion for the animations.",
-          },
-          {
-            type: "paragraph",
-            text: "I added features such as notes under the clock that syncs between all open tabs (so that teachers could add messages during exams), appearance settings (clock positioning, colors, fonts, background images...), link sharing (so  you chould share your appearance configuration with a link).",
-          },
-          {
-            type: "paragraph",
-            text: "The hardest part was figuring out how to persist all of these settings and parameters. I discovered Dexie, which allowed me to learn about state management. In the same way, the notes feature that syncs between tabs taught me about broadcasting channels.",
-          },
-        ],
-      },
-      {
-        heading: "What I learned",
-        content: [
-          {
-            type: "paragraph",
-            text: "This simple project improved my web design skills, taught me state management, and designing an interface that stays clean. It was my first true web project.",
-          },
-        ],
-      },
-    ],
-
-    links: [
-      {
-        label: "Live website",
-        url: "https://clock-cuboost.vercel.app",
-      },
-      {
-        label: "Source code",
-        url: "https://github.com/devgueny/clock",
-      },
-    ],
-  },
   {
     slug: "projectile-simulation",
     title: "Projectile Simulation",
@@ -269,6 +203,140 @@ const pe = p.gravity * s.y;`,
             text: "I wanted to apply the physics formulas learned in class in a clean Next.js simulation. We saw how we could do it in Python in class, so I was easily able to use that knowledge and apply it  in TypeScript.",
           },
         ],
+      },
+    ],
+    links: [
+      {
+        label: "Physics source code",
+        url: "https://github.com/devgueny/portfolio/blob/main/components/projects/projectile-simulation/lib/physics/projectile.ts",
+      },
+    ],
+  },
+
+  {
+    slug: "movie-tracker-app",
+    title: "Movie Tracker App",
+    subtitle: "An extremely customizable clock app",
+    description:
+      "A web app to track and discover movies and TV Shows with a clean and modern interface.",
+    technologies: ["Next.js", "Design", "TypeScript"],
+    year: "2025",
+    featured: true,
+    status: "In progress",
+    image: "/projects/images/movie-tracker.png",
+
+    sections: [
+      {
+        heading: "The idea",
+        content: [
+          {
+            type: "paragraph",
+            text: "I noticed that I was constantly writing down the name of movies and TV shows I enjoyed. This is why I decided to create my own movie tracking app that could present these movies or shows in a nice way but also add them to lists, add notes, see the cast, similar movies, and much more!",
+          },
+          {
+            type: "image",
+            src: "/projects/movies/movie-overview.png",
+            alt: "Movie Overview Page",
+          },
+        ],
+      },
+      {
+        heading: "The process",
+        content: [
+          {
+            type: "paragraph",
+            text: "I used Next.js as the framework, Tailwind CSS for styling, Shadcn for the components library, and Firebase by Google for the database.",
+          },
+          {
+            type: "paragraph",
+            text: "The metadata for the media comes from the TMDB and OMDb API (including things like poster images, cast, where to watch it, similar movies), and I then made a cool interface for it. You can log in with an account and save the movies into lists, mark them as watched and leave a review for youself.",
+          },
+          {
+            type: "paragraph",
+            text: "The hardest part was designing the interface. I put a lot of thought on the user experience and how to make it aesthetic.",
+          },
+        ],
+      },
+      {
+        heading: "What I learned",
+        content: [
+          {
+            type: "paragraph",
+            text: "This project improved my web design skills, especially how to design an interface that stays clean, but also backend logic with APIs, databases, and account creation.",
+          },
+        ],
+      },
+    ],
+
+    links: [
+      {
+        label: "Source code",
+        url: "https://github.com/devgueny/movies-database",
+      },
+    ],
+  },
+  {
+    slug: "clock-app",
+    title: "Clock Web App",
+    subtitle: "An extremely customizable clock app",
+    description:
+      "A distraction-free, customizable clock and exam timer web app built to replace classroom timers, with features such as cross-tab synced notes and shareable configurations.",
+    technologies: ["Next.js", "Design", "TypeScript"],
+    year: "2025",
+    featured: true,
+    status: "Completed",
+    image: "/projects/images/clock-app.png",
+
+    sections: [
+      {
+        heading: "The idea",
+        content: [
+          {
+            type: "paragraph",
+            text: "I noticed that my teachers were often using websites to display the time during an exam, but these websites almost always had ads and distracting elements. This is why I decided to create my own clock web app that could show the time or a timer.",
+          },
+          {
+            type: "paragraph",
+            text: "Even though it may seem like a simple project, I kept adding features for fun. What started as a bare-bones project ended up having more than 6000 lines of TypeScript code.",
+          },
+        ],
+      },
+      {
+        heading: "The process",
+        content: [
+          {
+            type: "paragraph",
+            text: "I used Next.js as the framework, Tailwind CSS for styling, Shadcn for the components library, Dexie for the database and Framer Motion for the animations.",
+          },
+          {
+            type: "paragraph",
+            text: "I added features such as notes under the clock that syncs between all open tabs (so that teachers could add messages during exams), appearance settings (clock positioning, colors, fonts, background images...), link sharing (so  you chould share your appearance configuration with a link).",
+          },
+          {
+            type: "paragraph",
+            text: "The hardest part was figuring out how to persist all of these settings and parameters. I discovered Dexie, which allowed me to learn about state management. In the same way, the notes feature that syncs between tabs taught me about broadcasting channels.",
+          },
+        ],
+      },
+      {
+        heading: "What I learned",
+        content: [
+          {
+            type: "paragraph",
+            text: "This simple project improved my web design skills, taught me state management, and designing an interface that stays clean. It was my first true web project.",
+          },
+        ],
+      },
+    ],
+
+    links: [
+      {
+        label: "Live website",
+        url: "https://clock-cuboost.vercel.app",
+      },
+      {
+        label: "Source code",
+        url: "https://github.com/devgueny/clock",
       },
     ],
   },
