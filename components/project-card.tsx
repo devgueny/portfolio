@@ -31,7 +31,7 @@ export function ProjectCard({
           </div>
         )}
 
-        <div className="absolute right-4 top-4 flex h-8 w-8 items-center justify-center rounded-full bg-white/80 opacity-0 transition-opacity group-hover:opacity-100">
+        <div className="absolute right-4 top-4 flex h-8 w-8 items-center justify-center rounded-full bg-background/80 opacity-0 transition-opacity group-hover:opacity-100">
           <ArrowUpRight size={15} className="project-arrow" />
         </div>
       </div>

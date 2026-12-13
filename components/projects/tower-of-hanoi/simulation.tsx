@@ -128,7 +128,7 @@ export default function TowerOfHanoi() {
           <div className="absolute inset-0 bg-white/30 backdrop-blur-md" />
 
           <div className="relative z-10 flex flex-col items-center gap-4 px-4 text-center">
-            <p className="text-sm font-medium">
+            <p className="text-sm text-black font-medium">
               Try out my project by clicking the button below!
             </p>
             <Button onClick={() => setHasLaunched(true)} size="lg">

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
+import { ModeToggle } from "./theme/mode-toggle";
 
 export function SiteFooter() {
   return (
@@ -12,7 +13,7 @@ export function SiteFooter() {
           <p className="mt-1 text-xs">My high school portfolio.</p>
         </div>
 
-        <div className="flex gap-5 text-xs">
+        <div className="flex gap-5 text-xs items-center justify-center">
           <Link href="/#projects" className="hover:text-black">
             Projects
           </Link>
@@ -26,7 +27,7 @@ export function SiteFooter() {
             GitHub <ArrowUpRight size={12} />
           </a>
 
-          <span>Made in 2026</span>
+          <ModeToggle />
         </div>
       </div>
     </footer>
