@@ -19,14 +19,6 @@ export function SiteHeader() {
           <Link href="/#about" className="transition-colors hover:text-black">
             About
           </Link>
-
-          {/* <a
-            href="mailto:hello@example.com"
-            className="flex items-center gap-1 transition-colors hover:text-black"
-          >
-            Contact
-            <ArrowUpRight size={13} />
-          </a> */}
         </nav>
       </div>
     </header>
